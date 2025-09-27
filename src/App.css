@@ -1,0 +1,208 @@
+/* ================= GLOBAL STYLES ================= */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7f9;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* center horizontally */
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+/* ================= LOGIN PAGE ================= */
+#login {
+  max-width: 400px;
+  margin: 5rem auto;
+  background: #fff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+#login h2 {
+  margin-bottom: 2rem;
+  color: #0d6efd;
+}
+
+#login input {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+#login button {
+  width: 100%;
+  padding: 12px;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#login button:hover {
+  background-color: #0b5ed7;
+}
+
+/* ================= PRODUCT PAGE ================= */
+h2 {
+  color: #0d6efd;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center; /* center the cards */
+}
+
+.col-md-6 {
+  flex: 1 1 calc(50% - 1.5rem);
+  display: flex;
+  justify-content: center; /* center card inside column */
+}
+
+/* ================= CARDS ================= */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 100%;
+  max-width: 350px; /* control card width */
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card h5 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #0d6efd;
+}
+
+.card p {
+  font-size: 16px;
+  color: #555;
+}
+
+.fw-bold {
+  font-weight: 700;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-bottom: 5px;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #bb2d3b;
+}
+
+.btn-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border: none;
+}
+
+.btn-warning:hover {
+  background-color: #e0a800;
+}
+
+.btn-success {
+  background-color: #198754;
+  color: #fff;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #157347;
+}
+
+/* ================= ADD PRODUCT FORM ================= */
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+form h4 {
+  margin-bottom: 15px;
+  color: #0d6efd;
+  text-align: center;
+}
+
+/* ================= CART PAGE ================= */
+.cart-summary {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cart-summary p {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ================= LINKS ================= */
+a.btn {
+  display: inline-block;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .col-md-6 {
+    flex: 1 1 100%;
+  }
+
+  .row {
+    gap: 1rem;
+    justify-content: center;
+  }
+}
